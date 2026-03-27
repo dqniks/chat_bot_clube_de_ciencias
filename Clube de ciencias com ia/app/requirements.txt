@@ -1,0 +1,7 @@
+flask
+openai
+python-dotenv
+PyMuPDF
+faiss-cpu
+numpy
+gunicorn
